@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<persistence xmlns="https://jakarta.ee/xml/ns/persistence"
+             xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+             xsi:schemaLocation="https://jakarta.ee/xml/ns/persistence
+                                 https://jakarta.ee/xml/ns/persistence/persistence_3_0.xsd"
+             version="3.0">
+
+    <persistence-unit name="arthubPU" transaction-type="RESOURCE_LOCAL">
+        <provider>org.hibernate.jpa.HibernatePersistenceProvider</provider>
+
+        <class>br.com.arthub.model.Usuario</class>
+        <class>br.com.arthub.model.Artista</class>
+        <class>br.com.arthub.model.Consumidor</class>
+        <class>br.com.arthub.model.Portfolio</class>
+        <class>br.com.arthub.model.Servico</class>
+        <class>br.com.arthub.model.Comissao</class>
+        <class>br.com.arthub.model.Pagamento</class>
+        <class>br.com.arthub.model.Follow</class>
+        <class>br.com.arthub.model.Favorito</class>
+        <class>br.com.arthub.model.Chat</class>
+        <class>br.com.arthub.model.Mensagem</class>
+        <class>br.com.arthub.model.Comunidade</class>
+        <class>br.com.arthub.model.Post</class>
+        <class>br.com.arthub.model.Convite</class>
+        <class>br.com.arthub.model.Recomendacao</class>
+        <class>br.com.arthub.model.Trade</class>
+        <class>br.com.arthub.model.Report</class>
+        <class>br.com.arthub.model.Musica</class>
+        <class>br.com.arthub.model.FiltroDestaque</class>
+
+        <properties>
+            <property name="jakarta.persistence.jdbc.driver"
+                      value="com.mysql.cj.jdbc.Driver"/>
+            <property name="jakarta.persistence.jdbc.url"
+                      value="jdbc:mysql://localhost:3306/arthub?useSSL=false&amp;serverTimezone=UTC"/>
+            <property name="jakarta.persistence.jdbc.user"     value="root"/>
+            <property name="jakarta.persistence.jdbc.password" value="SUA_SENHA"/>
+
+            <property name="hibernate.dialect"
+                      value="org.hibernate.dialect.MySQLDialect"/>
+            <property name="hibernate.show_sql"  value="true"/>
+            <property name="hibernate.format_sql" value="true"/>
+
+            <!-- Como você já tem o ArtHubSql.sql, use 'none' ou 'validate' -->
+            <property name="hibernate.hbm2ddl.auto" value="none"/>
+        </properties>
+    </persistence-unit>
+</persistence>
